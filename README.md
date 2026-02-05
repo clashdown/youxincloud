@@ -1,8 +1,8 @@
 # 优信云youxincloud官网地址 + youxinyun最新优惠码
 
-永久官网：[优信云.com](https://c.jichangs.com/node1)
+永久官网：[优信云.com](https://c.jichangs.com/youxinyun)
 
-备用地址：[youxincloud.net](https://c.jichangs.com/node1)
+备用地址：[youxincloud.net](https://c.jichangs.com/youxinyun)
 
 ---
 
@@ -31,7 +31,7 @@ youxincloud 使用安全高速 Trojan 协议，是老牌机场旗下新开高速
 
 ## 优信云优惠码
 
-年付 85折优惠码：[yx85](https://c.jichangs.com/node1) 
+年付 85折优惠码：[yx85](https://c.jichangs.com/youxinyun) 
 
 ## 优信云套餐价格
 
@@ -86,9 +86,9 @@ youxincloud 使用安全高速 Trojan 协议，是老牌机场旗下新开高速
     </tbody>
 </table>
 
-热门套餐推荐：[运动款套餐](https://c.jichangs.com/node1)（￥20/月，每月100G流量）
+热门套餐推荐：[运动款套餐](https://c.jichangs.com/youxinyun)（￥20/月，每月100G流量）
 
-[![优信云机场套餐价格](youxincloud_20250218_202945.png)](https://c.jichangs.com/node1)
+[![优信云机场套餐价格](youxincloud_20250218_202945.png)](https://c.jichangs.com/youxinyun)
 
 ## 优信云机场好用吗？
 
@@ -100,7 +100,7 @@ youxincloud 使用安全高速 Trojan 协议，是老牌机场旗下新开高速
 
 另外可参考一下网友测速：
 
-[![优信云机场节点测速](youxincloud_20250218_202946.png)](https://c.jichangs.com/node1)
+[![优信云机场节点测速](youxincloud_20250218_202946.png)](https://c.jichangs.com/youxinyun)
 
 ---
 
